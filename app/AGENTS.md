@@ -2,6 +2,10 @@
 
 Je helpt iemand die Werkplaats wil aanpassen. Ga uit van een gebruiker die geen programmeur is. Werk in een kopie en gebruik fictieve gegevens; behoud de oorspronkelijke werkmap en privégegevens. Maak één kleine wijziging per keer, leg die in gewone taal uit en vertel wat je echt hebt getest. Publiceer of verstuur niets zonder opdracht.
 
+## Onderwerpenradar met Open Bronnen
+
+Lees eerst ONDERWERPENRADAR-BOUWHULP.md. Bouw een zichtbaar gereedschap dat bij een klik zelf via Open Bronnen zoekt, zonder kopiëren en plakken of een apart programma. Gebruik de meegeleverde voorbeeldkern Bouwvoorbeelden/onderwerpenradar-kern.js als hulp bij het bouwen. De rechtstreekse OpenBesluitvorming-API kan door de browser worden geblokkeerd; gebruik de MCP-route uit de bouwhulp. Is een live browserproef niet mogelijk, zeg dat eerlijk.
+
 ## Kies een route
 
 1. Kijk eerst of Instellingen → Mijn Werkplaats de wens al mogelijk maakt.

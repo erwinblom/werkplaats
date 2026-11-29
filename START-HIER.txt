@@ -26,6 +26,6 @@ Begin bij Instellingen → Mijn Werkplaats. Wil je meer aanpassen? Maak een kopi
 
 Voorbeeldopdracht: Dit is een kopie van Werkplaats. Ik ben geen programmeur. Lees Bestanden/AGENTS.md en Bestanden/LEESMIJ.txt. Ik wil [één concrete wijziging]. Behoud opslag, functies en licenties. Werk in deze kopie, zonder privégegevens. Vertel welke bestanden je wijzigt en wat je echt getest hebt. Publiceer niets. Help me de kopie openen en met een fictieve notitie bewaren en heropenen.
 
-Voorbeeld Onderwerpenradar: Lees eerst AGENTS.md. Voeg aan mijn Werkplaats een Onderwerpenradar toe. Laat me onderwerpen bewaren en via Open Bronnen openbare bestuursdocumenten zoeken. Toon bij opnieuw zoeken welke documenten nieuw zijn. Bewaar mijn keuzes lokaal, toon links naar de bronnen en test of het werkt.
+Voorbeeld Onderwerpenradar: Ik wil graag een Onderwerpenradar in mijn Werkplaats. Daarin wil ik onderwerpen bewaren en zien welke openbare stukken gemeenten en andere lokale overheden daarover publiceren. Gebruik Open Bronnen op https://openbronnen.fastmovingtargets.nl/mcp om rechtstreeks te zoeken en laat me zien wat er sinds mijn vorige zoekopdracht nieuw is.
 
 Meer uitleg staat in Bestanden/LEESMIJ.txt en Bestanden/Uitleg.html. De eigen code is MIT; sommige onderdelen hebben eigen voorwaarden. Omvormen bevat een optionele functie met afzonderlijke licentie en netwerkverbinding: zie Bestanden/Apps/Omvormen/THIRD_PARTY_NOTICES.md.

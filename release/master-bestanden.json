@@ -1,7 +1,7 @@
 {
   "date": "2026-11-05T18:11:03.290071+00:00",
   "source": "App",
-  "feature": "Publieke Werkplaats met radar-bouwhulp; bestaande CH-702-afwerking behouden",
+  "feature": "Publieke Werkplaats met verduidelijkte radar-bouwhulp en voorbeeldkern",
   "exclusions": [
     "Bugs en Requests",
     "Persoonlijke Handpicked-correctie",
@@ -10,7 +10,7 @@
     "Ontwikkeltests en herstelbestanden"
   ],
   "files": {
-    "AGENTS.md": "1e7c6cd8e2ec49dcb6fd29a4b11934192182e4b71fce5dd28b3544f828248946",
+    "AGENTS.md": "5a136cd19780b85987e2badf53ae2ce123459d4fa5ebf3b3b8ae78e79b2c129c",
     "App-iconen/LEESMIJ.md": "aea1c9cdc4b7ffbd42f2a19f98927b49b0a576a81e0d0169fefb3b03b66ed935",
     "App-iconen/Maak Werkplaats-app.command": "cfa56b35ff6febeb1f9cc5278b929a8be09ac86cd3906ebd9c1d8a6807e4776c",
     "App-iconen/app-icon-192.png": "ffb62c001ea15d19b36e6c5ed55f5854862d147c59d2b9ad3e7eeda18769a2eb",
@@ -164,6 +164,7 @@
     "Apps/Werkbank/▶ Begin hier.html": "9d43a50ade0c42d8d3d238062e22f0d250b7409d1a4edd05772c4c58952c6fab",
     "BLOM-OS-VORMGEVING.md": "ee89d7bef77c6a6137b40fd58f269db242869e8d66eec443a02bc05a92084233",
     "Begin hier.html": "e86f492cd061160b00277af9ff7fdc566d97de7a29b530714e76b019549fb1f8",
+    "Bouwvoorbeelden/onderwerpenradar-kern.js": "0a7a4911420494b28f5ad213270c055372f16d32359bd9112ad73101729e1473",
     "Databases.md": "3fccb636631999b077a8b7be30fa7b70a35d949dd7b7564f81248ea68b53b6e1",
     "Downloads/Link-Bewaren-lokaal/LEESMIJ.md": "540edf39977c37f0afbcd1af78aed60f55559c2e95efac766943996f4db798f6",
     "Downloads/Link-Bewaren-lokaal/LICENSE": "fd64b6d5e44d43612c7669602cb46041e65df520c3ac657daae35bd40f70210d",
@@ -187,7 +188,7 @@
     "LICENSE": "fd64b6d5e44d43612c7669602cb46041e65df520c3ac657daae35bd40f70210d",
     "Link-bewaren.html": "2a1edc83807c122da4757dddb44ff9cdc4bfed49a7f1bec0a89764b08cdb4138",
     "ONDERHOUD.md": "c01731233bb030287f7a3c280e14d448803ae4ac557c177875109206a8bbdc3b",
-    "ONDERWERPENRADAR-BOUWHULP.md": "76505078ea436105c2a706665d916ec94eaf5e78c3dc500a20764b9397905de8",
+    "ONDERWERPENRADAR-BOUWHULP.md": "957dde2d6d921aa358c9ed4e4ddb97c93e9658dbff3dffc474309a06bca96fc1",
     "Over.html": "7019a790a0697ce679e06a03780bae7cee30926d8b55b6abebec20830d7ffa2e",
     "PRIVACY.md": "99760bcf6a0540fb080f5c9066927405bf6dfdea9948bbcf6155f95cf261090d",
     "Sjablonen/Werkplaats-boekhouding.xlsx": "8f3856b06aeab47a05ea1dc4ef2657e09b53a0e15b562be06ff99b287647cac5",

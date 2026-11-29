@@ -2,6 +2,12 @@
 
 Deze hulp is voor een persoonlijke Werkplaats-kopie als iemand vraagt onderwerpen te bewaren en openbare bestuursdocumenten via Open Bronnen te volgen. Een bestaande uitbreiding kan geen netwerk gebruiken of eigen bestanden kiezen. Behoud die afscherming; maak, als de gebruiker dit wenst, een eigen gereedschap in de appkopie met een zichtbare ingang en een weg terug. Lees eerst AGENTS.md. In een uitgepakte download staan `Begin hier.html` en `Bestanden/` naast elkaar; onderzoek hoe de startpagina en de code in `Bestanden/` werkelijk samenwerken. Bewerk niet alleen een bestand dat bij openen niet gebruikt wordt.
 
+## Eerst: bouw een directe zoekknop
+
+De radar moet bij een klik zelf zoeken via de hieronder beschreven MCP-aansluiting. Gebruik geen kopieer-en-plakroute via een chat en geen rechtstreekse browseraanroep naar de OpenBesluitvorming-API: die werd in Chrome bij lokaal openen geblokkeerd. Een apart programma is niet nodig voor de MCP-route. Als je daarvan moet afwijken, leg dat uit en noem het geen werkende directe koppeling.
+
+In `Bouwvoorbeelden/onderwerpenradar-kern.js` staat een voorbeeld van het maken en verwerken van MCP-verzoeken en het vergelijken van resultaten. Bestudeer en gebruik of pas deze kern aan; bouw zelf de radar, opslag en zichtbare ingang. Controleer de werkelijke werking in de browser; code of een simulatie is daarvoor geen bewijs.
+
 ## Openbare documenten zoeken
 
 De volgende openbare MCP-aansluiting is op 29 november 2026 gecontroleerd; beschikbaarheid en het schema kunnen veranderen:
