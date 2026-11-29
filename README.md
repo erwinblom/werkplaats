@@ -12,6 +12,8 @@ Gratis · Geen account · Lokaal bewaren · Dagelijks gebruik zonder AI
 
 Voor de eerste stappen en een opdracht om Werkplaats met AI naar eigen wens aan te passen, lees [START-HIER.txt](START-HIER.txt).
 
+Wil je een eigen onderwerpenradar maken? De download bevat een korte voorbeeldopdracht en [bouwhulp voor AI](app/ONDERWERPENRADAR-BOUWHULP.md). De radar wordt niet meegeleverd; je bouwt hem zelf in een kopie. Resultaten uit openbare bronnen zijn beperkt en moeten worden gecontroleerd.
+
 **Voor bewaren in een map heb je Chrome of Edge op je computer nodig.** Safari, Firefox en ingebouwde browsers kunnen hier geen werkmap kiezen. Je hoeft geen broncode aan te passen.
 
 ## Beginnen

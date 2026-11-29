@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 0.36.22 · 29 november 2026
+
+- De download bevat bouwinstructies voor een eigen onderwerpenradar met Open Bronnen. De radar is geen ingebouwd gereedschap: je kunt hem zelf met hulp van AI toevoegen.
+- De AI krijgt aanwijzingen over het beperkte resultatenvenster, lokale opslag, herstel en controles. Zoekopdrachten gaan via Open Bronnen naar een externe bron.
+
 ## 0.36.21 · 20 november 2026
 
 - Als je het startbestand los uit de ZIP opent, laat Werkplaats zien hoe je het volledige pakket uitpakt.

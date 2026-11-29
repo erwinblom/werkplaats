@@ -13,9 +13,12 @@ Je helpt iemand die Werkplaats wil aanpassen. Ga uit van een gebruiker die geen 
 - Bestaande werkmappen en documenten blijven openen; verander opslagformaten alleen met een geteste migratie.
 - Toon bewaren pas na bevestigde opslag, bewaar onopgeslagen invoer en meld fouten. Verwijder nooit stil gegevens.
 - Alles blijft lokaal, zonder tracking of verborgen diensten. Deel geen sleutels of persoonlijke gegevens.
+- Vraagt de gebruiker uitdrukkelijk om een externe openbare bron te doorzoeken, dan mag de zoekterm na zichtbare uitleg naar die bron. Houd overige werkgegevens lokaal en stuur geen persoonlijke gegevens of sleutels mee.
 - Behoud LICENSE en de licenties en credits van derden, waaronder Joost Plattel en Erik van Elten.
 
 ## Controleren
+
+Voor een onderwerpenradar met Open Bronnen: lees ook `ONDERWERPENRADAR-BOUWHULP.md` voor de aansluiting, nieuwe resultaten en bewaartests.
 
 Open Begin hier.html in Chrome of Edge, gebruik een fictieve werkmap, maak of wijzig iets, bewaar, sluit de browser en open opnieuw. Controleer het aangepaste gereedschap en eventuele export. Vertel wat niet getest is.
 
