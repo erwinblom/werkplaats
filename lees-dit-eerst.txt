@@ -1,0 +1,42 @@
+WERKPLAATS — LEES DIT EERST
+
+Werkplaats brengt je ideeën, teksten en projecten bij elkaar. Je werkt op je
+computer, zonder account. Deze download is de lokale versie; je gegevens worden
+niet automatisch uitgewisseld met de online Werkplaats of een andere browser.
+
+BEGINNEN
+1. Pak de hele ZIP uit op een vaste plek. Kies op Windows 'Alles uitpakken'.
+2. Open 'Begin hier.html' in Google Chrome of Microsoft Edge op je computer.
+   Gebruik zo nodig rechtsklik (Mac: Control-klik) en 'Openen met'. Laat de map
+   'Bestanden' naast het startbestand staan.
+3. Kies 'Nieuw beginnen' en kies waar je je werk wilt bewaren. Werkplaats maakt
+   daar 'Mijn Werkplaats'. Lukt dat niet, kies dan een lege map als werkmap.
+4. Maak je eerste notitie: vul een titel en tekst in en kies 'Bewaar'. Controleer
+   de melding dat je werk is opgeslagen. Met 'Bewaar alles' bewaar je het geheel.
+5. Open Werkplaats later opnieuw, kies 'Verder werken' en dezelfde werkmap.
+   Controleer of je notitie terugkomt.
+
+Je kunt daarna onder meer verzamelen, schrijven, teksten omvormen, projecten
+ordenen en taken bijhouden. Begin klein; je hoeft niet alle onderdelen te gebruiken.
+
+BEWAREN EN UPDATEN
+De browser bewaart een werkkopie, maar die kan verdwijnen als je browsergegevens
+wist. Bewaar je werk in je gekozen werkmap en maak daarvan zelf een back-up.
+Bewaar alles vóór je een nieuwe versie opent. Gebruik daarna dezelfde werkmap;
+laat een oude browserkopie nooit ongemerkt nieuwer werk vervangen.
+
+Chrome en Edge op een computer ondersteunen de benodigde maptoegang. Op Safari,
+Firefox en een telefoon werkt deze route niet volledig; gebruik waar beschikbaar
+import en export. De optionele 'Maak Werkplaats-app.command' is alleen voor een
+Mac-snelkoppeling en is niet nodig om te beginnen.
+
+AANPASSEN
+Begin in 'Instellingen' bij 'Mijn Werkplaats'. Wil je de tool zelf veranderen,
+werk dan in een kopie en gebruik een lege oefenwerkmap. De broncode en instructies
+staan op https://github.com/erwinblom/werkplaats en in deze download bij
+'Bestanden' en 'AGENTS.md'. Vraag een AI eerst één kleine wijziging te maken en
+controleer daarna bewaren en opnieuw openen. Behoud herkomst en licenties:
+sommige onderdelen hebben eigen voorwaarden. Bij optionele AI-herkenning in
+Omvormen zijn een eerste modeldownload en licentiesignaal nodig.
+
+Meer uitleg: START-HIER.txt en de hulp in Werkplaats.

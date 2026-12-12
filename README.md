@@ -10,7 +10,7 @@ Gratis · Geen account · Lokaal bewaren · Dagelijks gebruik zonder AI
 
 > **Klaar voor gebruik, en te personaliseren.** Het werkt zoals het is. Wil je het naar je eigen hand zetten, dan kan dat ook. [Spring naar: maak het van jezelf](#maak-het-van-jezelf).
 
-Voor de eerste stappen en een opdracht om Werkplaats met AI naar eigen wens aan te passen, lees [START-HIER.txt](START-HIER.txt).
+Voor de eerste stappen en een opdracht om Werkplaats met AI naar eigen wens aan te passen, lees [lees-dit-eerst.txt](lees-dit-eerst.txt).
 
 Wil je een eigen onderwerpenradar maken? De download bevat een korte voorbeeldopdracht en [bouwhulp voor AI](app/ONDERWERPENRADAR-BOUWHULP.md). De radar wordt niet meegeleverd; je bouwt hem zelf in een kopie. Resultaten uit openbare bronnen zijn beperkt en moeten worden gecontroleerd.
 
@@ -27,7 +27,7 @@ Wil je een eigen onderwerpenradar maken? De download bevat een korte voorbeeldop
 
 Download de ZIP en pak die volledig uit. Kies op Windows **Alles uitpakken** bij de ZIP. Dubbelklik op de Mac in Finder op de ZIP.
 
-Open **Werkplaats → Begin hier.html** in Chrome of Edge. Gebruik op Windows **rechtsklik → Openen met** en op de Mac **Control-klik → Open met**. Laat de map **Bestanden** ernaast staan. **START-HIER.txt** helpt je met je eerste notitie en je eerste aanpassing. Op de Mac kun je het optionele `.command`-bestand overslaan.
+Open **Werkplaats → Begin hier.html** in Chrome of Edge. Gebruik op Windows **rechtsklik → Openen met** en op de Mac **Control-klik → Open met**. Laat de map **Bestanden** ernaast staan. **lees-dit-eerst.txt** helpt je met je eerste notitie en je eerste aanpassing. Op de Mac kun je het optionele `.command`-bestand overslaan.
 
 Website en download worden uit dezelfde gecontroleerde Master gemaakt. Een gedownloade versie werkt zichzelf niet bij: download voor verbeteringen de nieuwe uitgave. Je werk wordt niet automatisch gesynchroniseerd tussen versies of browsers.
 
