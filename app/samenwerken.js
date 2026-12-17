@@ -90,6 +90,6 @@ window.Samenwerken=(()=>{
   check.onchange=async()=>{const done=check.checked;check.disabled=true;try{await setTaskDone(task.id,done);}catch(e){check.checked=!done;Koppelingen.notice(I18n.value(I18n.ui("Taak niet bijgewerkt: {0}",'Taak niet bijgewerkt: '+e.message)));}finally{check.disabled=false;}};
   return label;
  }
- async function document(name,content){let documentName;await BewaarAlles.updateTool('Werkbank',(_,s)=>{s.documents=s.documents||[];let chosen=name,n=2;while(s.documents.some(d=>d.name===chosen))chosen=name.replace(/\.md$/, '')+' ('+(n++)+').md';s.documents.push({name:chosen,path:'converter/'+chosen,content});s.activeDocument='converter/'+chosen;documentName=chosen;});return documentName;}
+ async function document(name,content){let documentName;await BewaarAlles.updateTool('Werkbank',(_,s)=>{s.documents=s.documents||[];let chosen=name,n=2;while(s.documents.some(d=>d.name===chosen))chosen=name.replace(/\.md$/, '')+' ('+(n++)+').md';s.documents.push({name:chosen,path:'converter/'+chosen,content,explicit:true});s.activeDocument='converter/'+chosen;documentName=chosen;});return documentName;}
  return {migrateContactActions,contacts,projects,identify,business,setBusiness,completeDraftBusiness,send,document,setTaskDone,taskCheckbox};
 })();

@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## Nog niet uitgebracht · 17 december 2026
+
+- Documenten die vanuit Verzamelen naar Schrijven zijn gestuurd, blijven in de documentenlijst zichtbaar, ook na opnieuw openen van de werkmap. Nieuwe overdrachten blijven afzonderlijk van eventuele gelijknamige bestanden.
+
 ## 0.36.22 · 29 november 2026
 
 - De download bevat bouwinstructies voor een eigen onderwerpenradar met Open Bronnen. De radar is geen ingebouwd gereedschap: je kunt hem zelf met hulp van AI toevoegen.

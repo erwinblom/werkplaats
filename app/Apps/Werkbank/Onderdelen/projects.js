@@ -12,7 +12,7 @@ function compareWritingFolders(a,b){
 let selectedProject='all';
 try { selectedProject=GereedschapskistMode.storage.getItem('mw-project')||'all'; } catch {}
 function projectRoot(path,name=selectedProject){if(name==='all')return '';return path===name||path.startsWith(name+'/')?name:null;}
-function projectIncludes(path){return selectedProject==='all'||projectRoot(path)!==null;}
+function projectIncludes(path){return selectedProject==='all'||projectRoot(path)!==null||(selectedProject==='Schrijven'&&path.startsWith('converter/'));}
 function projectFiles(){return files.filter(f=>projectIncludes(f.relativePath));}
 function projectTreePath(path){return path;}
 function rememberProject(){try{GereedschapskistMode.storage.setItem('mw-folders-'+selectedProject,JSON.stringify([...expandedFolders]));if(activeFile&&projectIncludes(activeFile.relativePath))GereedschapskistMode.storage.setItem('mw-document-'+selectedProject,activeFile.relativePath);}catch{}}

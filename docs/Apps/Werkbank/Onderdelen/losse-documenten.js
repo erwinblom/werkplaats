@@ -249,7 +249,7 @@ async function updateConnectedDocument(parent,handle,expected,next){
    await saveDirectoryHandles(storedFolders);fileContents.clear();converterFiles.clear();
    for(const [name,item]of restored)converterFiles.set(name,item);
    saveConverterFiles();selectedProject=diskFolder?'Schrijven':previousProject;await loadFiles();
-   if(diskFolder){for(const path of folderHandlesByPath.keys())if(path==='Schrijven'||path.startsWith('Schrijven/'))expandedFolders.add(path);renderFileList();}
+   if(diskFolder){for(const path of folderHandlesByPath.keys())if(path==='Schrijven'||path.startsWith('Schrijven/'))expandedFolders.add(path);if(restored.size)expandedFolders.add('converter');renderFileList();}
    if(!selectedPath&&previousPath)selectedPath=previousPath;
    const index=files.findIndex(f=>f.relativePath===selectedPath);
    if(selectedProject!=='Schrijven'){if(index>=0)await selectFile(index);else if(files.length)await selectFile(0);}
